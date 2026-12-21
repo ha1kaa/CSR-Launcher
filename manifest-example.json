@@ -1,0 +1,51 @@
+{
+  "version": "2.0.0",
+  "event": "Stars Challenge Edition 3",
+  "updated": "2027-01-15T20:00:00Z",
+  "server": {
+    "name": "CSR | Stars Challenge",
+    "ip": "199.127.63.162",
+    "port": 9600,
+    "httpPort": 8081,
+    "password": ""
+  },
+  "csp": {
+    "minVersion": "0.3.1-preview1",
+    "required": true
+  },
+  "mods": [
+    {
+      "id": "oreca_07_lmp2",
+      "type": "car",
+      "path": "content/cars/oreca_07_lmp2",
+      "downloadUrl": "https://github.com/ha1kaa/CSR-Launcher/releases/latest/download/oreca_07_lmp2.zip",
+      "size": 52428800,
+      "files": {
+        "data.acd": "sha256:abc123def456...",
+        "data/car.ini": "sha256:789ghi012jkl..."
+      }
+    },
+    {
+      "id": "maserati_mc12_gt1",
+      "type": "car",
+      "path": "content/cars/maserati_mc12_gt1",
+      "downloadUrl": "https://github.com/ha1kaa/CSR-Launcher/releases/latest/download/maserati_mc12_gt1.zip",
+      "size": 31457280,
+      "files": {
+        "data.acd": "sha256:mno345pqr678..."
+      }
+    },
+    {
+      "id": "daytona_2026",
+      "type": "track",
+      "path": "content/tracks/daytona_2026",
+      "downloadUrl": "https://github.com/ha1kaa/CSR-Launcher/releases/latest/download/daytona_2026.7z",
+      "size": 314572800,
+      "files": {
+        "models.ini": "sha256:stu901vwx234...",
+        "data/surfaces.ini": "sha256:yza567bcd890..."
+      }
+    }
+  ],
+  "launcherMinVersion": "1.0.0"
+}

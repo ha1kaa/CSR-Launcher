@@ -1,0 +1,43 @@
+{
+  "name": "csr-launcher",
+  "productName": "CSR Launcher",
+  "version": "1.0.0",
+  "description": "Launcher de mods para eventos de Assetto Corsa — CSR Esports",
+  "main": "app/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "dependencies": {
+    "7zip-min": "^2.0.0",
+    "extract-zip": "^2.0.1"
+  },
+  "devDependencies": {
+    "electron": "^28.3.3",
+    "electron-builder": "^24.0.0"
+  },
+  "build": {
+    "appId": "app.csr-esports.launcher",
+    "productName": "CSR Launcher",
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": true,
+      "allowToChangeInstallationDirectory": false
+    },
+    "files": [
+      "app/**/*",
+      "assets/**/*"
+    ],
+    "publish": {
+      "provider": "github",
+      "owner": "ha1kaa",
+      "repo": "CSR-Launcher"
+    }
+  },
+  "allowScripts": {
+    "electron@28.3.3": true
+  }
+}

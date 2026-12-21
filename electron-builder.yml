@@ -1,0 +1,15 @@
+appId: app.csr-esports.launcher
+productName: CSR Launcher
+win:
+  target: nsis
+  icon: assets/icon.ico
+nsis:
+  oneClick: true
+  allowToChangeInstallationDirectory: false
+files:
+  - app/**/*
+  - assets/**/*
+publish:
+  provider: github
+  owner: ha1kaa
+  repo: CSR-Launcher
